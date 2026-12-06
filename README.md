@@ -23,5 +23,7 @@ TideVR handles the boilerplate of networked VR in Unreal Engine, player rig repl
 - *COMING SOON:* Additional Unreal Engine version support
 - [x] Voice chat integration (Photon Voice 2)
 - *STILL IN THE WORKS:* Pre-built physics grab & interaction components
+- [x] Cosmetic System
+- [x] Encrypted Data Saver so no players can easily gain access to cosmetics illegally
 
 ### (THIS PROJECT IS UNFINISHED, BUT YET TO COME SOON IN 2027!)
