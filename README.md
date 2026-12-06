@@ -1,8 +1,8 @@
 # TideVR
 
-A lightweight VR multiplayer framework built on **Photon Fusion 2** for **Unreal Engine 5.8**.
+A lightweight VR multiplayer framework built on **Photon Fusion 2** & **Photon Voice 2** for **Unreal Engine 5.8**.
 
-TideVR handles the boilerplate of networked VR—player rig replication, room/lobby flow, and synced physics interactions, so you can focus on building your game.
+TideVR handles the boilerplate of networked VR in Unreal Engine, player rig replication, room/lobby flow, and synced physics interactions, so you can focus on building your game.
 
 ## Features
 - **Photon Fusion 2 Integration:** Drop-in multiplayer session management and state synchronization.
