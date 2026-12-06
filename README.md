@@ -23,3 +23,5 @@ TideVR handles the boilerplate of networked VR—player rig replication, room/lo
 - *COMING SOON:* Additional Unreal Engine version support
 - [x] Voice chat integration (Photon Voice 2)
 - *STILL IN THE WORKS:* Pre-built physics grab & interaction components
+
+### (THIS PROJECT IS UNFINISHED, BUT YET TO COME SOON IN 2027!)
